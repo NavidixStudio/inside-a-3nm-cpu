@@ -83,6 +83,15 @@ Or open the hosted live experience directly (English UI): **[`navidixstudio.com/
 
 ---
 
+## More Open-Source Projects by Navidix Studio
+
+- **[`geometry-of-meaning`](https://github.com/NavidixStudio/geometry-of-meaning)** — Interactive 3D WebGL lab visualizing LLM word embeddings, vector algebra & Self-Attention
+- **[`navidix-webgl-labs`](https://github.com/NavidixStudio/navidix-webgl-labs)** — All 7 zero-build 3D WebGL science labs + reusable procedural Three.js PBR & FLIR PDE toolkit
+- **[`ai-production-budget-calculator`](https://github.com/NavidixStudio/ai-production-budget-calculator)** — Zero-dependency MIT 4K AI video, photo, audio & live OpenRouter budget calculator
+- **[`navidix-studio`](https://github.com/NavidixStudio/navidix-studio)** — Full 470+ model Navidix Studio OS showcase & verified OAuth 2.1 Remote MCP Server
+
+---
+
 ## License
 
-MIT © 2026 [Mohammad Navidi — Navidix Studio](https://navidixstudio.com)
+MIT © 2026 [Mohammad Navidi — Navidix Studio](https://navidixstudio.com/en/)
